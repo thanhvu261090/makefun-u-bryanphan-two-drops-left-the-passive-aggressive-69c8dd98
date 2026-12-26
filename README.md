@@ -30,6 +30,12 @@ chose to walk away. The closing "Refills are free, by the way" lands
 the final, sweetly unnecessary twist -- exactly the tone of a note
 taped to an office coffee machine.
 
+## Finisher note
+
+Two drops are not a serving; they are a confession. The note keeps its
+manners, points at the evidence, and signs off with the refill reminder
+every shared kitchen deserves.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).

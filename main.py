@@ -11,6 +11,10 @@ Why this line: the thanks is the sting. Two drops are framed not as an
 accident but as evidence -- proof the culprit saw the empty pot and
 walked away anyway -- and the closing "by the way" delivers the polite
 little twist of the knife a taped-up office note lives for.
+
+Finisher note: the note never raises its voice. It thanks, it presents
+the two drops as evidence, and it helpfully mentions that refills are
+free -- the sweetest possible way to say "we all know it was you".
 """
 
 import os
